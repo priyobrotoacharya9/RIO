@@ -27,7 +27,6 @@ fast_low_dwell
 
 Return the same JSON schema as before, including rationale for every region. Keep the six archetypes distinct. Use fast_low_dwell as the canonical dwelling-time archetype name; low_dwelling_time is only an alias.
 
-
 REGION NOVELTY AND TARGET-FLOOR REQUIREMENTS
 
 Use recent HVC efficiency improvements to decide whether to retain or redefine profile definitions.
